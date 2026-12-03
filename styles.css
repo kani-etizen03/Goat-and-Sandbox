@@ -3,15 +3,15 @@
   サイト全体の雰囲気を変える時は、まずこの変数を編集します。
 ================================================== */
 :root {
-  --bg: #f0f0f0;
-  --panel: #b0b0b0;
-  --panel-2: #bfbfbf;
-  --text: #212121;
+  --bg: #f7f7f7;
+  --panel: #d0d0d0;
+  --panel-2: #efefef;
+  --text: #313131;
   --muted: #5c5c5c;
   --line: rgba(49, 49, 49, 0.849);
-  --accent: #0000ff;
+  --accent: #0070f9;
   --shadow: rgba(0, 0, 0, 0.42);
-  --label: #302620;
+  --label: #3a3a3a;
 }
 
 /*font読み込み用。font/内から読み出しする*/
@@ -653,41 +653,6 @@ top-pageのレイアウト用div。toppage-visualとnews-previewを横並びに�
   z-index: 5;
 }
 
-/*====================================
-
-.page-layout {
-  display: flex;
-  position: relative;
-  align-items: flex-start;
-  z-index: 5;
-}
-
-=========================修正予定。画像がmain-contentに制限される。左寄せに失敗。サイズ要調整。
-imgタグつけろあほ！！！！修正完了。
-================================== 
-.toppage-visual {
-  position: flex;
-  left: 0;
-  top: 0;
-  height: 800px;
-  z-index: -1;
-}
-
-.toppage-visual img {
-width: 50vw;
-height: 100%;
-position: relative;
-left: 0;
-top: 10vw;
-  object-fit: cover;
-}
-
-top-pageに統合するため廃止予定。
-============*/
-
-
-/*人の業って深いよね*/
-
 .toppage-visual {
   position: relative;
   flex: 0 0 30%;
@@ -931,7 +896,6 @@ top-pageのビジュアルラベル。左上と左下に表示する。*/
 #tab-characters:checked ~ .tab-labels label[for="tab-characters"],
 #tab-geography:checked ~ .tab-labels label[for="tab-geography"],
 #tab-armament:checked ~ .tab-labels label[for="tab-armament"],
-#tab-record:checked ~ .tab-labels label[for="tab-record"],
 #tab-chronicle:checked ~ .tab-labels label[for="tab-chronicle"],
 #tab-words:checked ~ .tab-labels label[for="tab-words"] {
   background: var(--text);
@@ -943,7 +907,6 @@ top-pageのビジュアルラベル。左上と左下に表示する。*/
 #tab-characters:checked ~ .panel-characters,
 #tab-geography:checked ~ .panel-geography,
 #tab-armament:checked ~ .panel-armament,
-#tab-record:checked ~ .panel-record,
 #tab-chronicle:checked ~ .panel-chronicle,
 #tab-words:checked ~ .panel-words {
   display: block;
@@ -1339,80 +1302,64 @@ top-pageのビジュアルラベル。左上と左下に表示する。*/
   left: var(--x);
   top: var(--y);
   z-index: 3;
-  padding: 0;
-  /*border: 1px solid rgba(238, 242, 239, 0.72);
-  background: #666;
-  box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.28);*/
-  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  height: auto;
+  padding: 1em;
+  border: 2px solid var(--text);
+  border-radius: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "font-jp";
+  font-size: 8pt;
+  line-height: 1;
+  white-space: nowrap;
+  transform: translate(-50%, -50%) scale(var(--map-icon-scale, 1));
   cursor: pointer;
-  transition: background 0.2s ease, border-color 0.2s ease, filter 0.2s ease, transform 0.2s ease;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 
 .map-icon:hover,
 .map-icon.is-locating {
+  background: var(--text);
+  color: var(--bg);
   border-color: var(--text);
-  filter: brightness(1.35);
-  transform: translate(-50%, -50%) scale(1.25);
+  transform: translate(-50%, -50%) scale(var(--map-icon-scale, 1));
 }
 
 .map-icon.is-locating::after {
   content: "";
   position: absolute;
-  inset: -14px;
-  border: 2px solid var(--accent);
-  border-radius: 50%;
+  inset: -0.7em;
+  border: 3px solid var(--text);
   animation: intMapPulse 0.85s ease-out 2;
 }
 
 @keyframes intMapPulse {
-  from { opacity: 0.9; transform: scale(0.5); }
-  to { opacity: 0; transform: scale(1.55); }
+  from { opacity: 0.9; transform: scale(0.75); }
+  to { opacity: 0; transform: scale(1.2); }
 }
 
-.map-icon-circle {
-  width: 25px;
-  height: 25px;
-  border-radius: 50%;
-}
-
-.map-icon-triangle {
-  width: 25px;
-  height: 25px;
-  clip-path: polygon(50% 0, 100% 100%, 0 100%);
-}
-
-.map-icon-square {
-  width: 25px;
-  height: 25px;
-  border-radius: 2px;
-}
-
-.map-icon-pentagon {
-  width: 25px;
-  height: 25px;
-  clip-path: polygon(50% 0, 100% 38%, 82% 100%, 18% 100%, 0 38%);
-}
-
-.map-icon-hexagon {
-  width: 25px;
-  height: 25px;
-  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
-}
-
+.map-icon-circle,
+.map-icon-triangle,
+.map-icon-square,
+.map-icon-pentagon,
+.map-icon-hexagon,
 .map-icon-4-1 {
- width: 30px;
- height: 30px; 
+  width: auto;
+  height: auto;
+  clip-path: none;
+  border-radius: 0;
 }
-
 
 #tab-nation:checked ~ .panel-nation .map-icon[data-map-panel="nation"],
 #tab-geography:checked ~ .panel-geography .map-icon[data-map-panel="geography"] {
-  background: rgba(0, 0, 0, 0);
-  border-color: var(--accent);
- /* box-shadow: 0 0 0 4px rgba(232, 211, 155, 0.18), 0 0 22px rgba(232, 211, 155, 0.5);*/
+  background: var(--bg);
+  color: var(--text);
+  border: 3px solid var(--text);
 }
-
-
 .int-map-mobile-toggle {
   display: none;
 }

@@ -130,6 +130,7 @@ document.addEventListener("DOMContentLoaded", () => {
       panY = clamp(panY, -maxPanY, maxPanY);
 
       canvas.style.setProperty("--map-zoom", zoomLevel.toFixed(2));
+      canvas.style.setProperty("--map-icon-scale", (1 / zoomLevel).toFixed(4));
       canvas.style.setProperty("--map-pan-x", `${panX}px`);
       canvas.style.setProperty("--map-pan-y", `${panY}px`);
       canvas.setAttribute("data-map-zoom", zoomLevel.toFixed(2));

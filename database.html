@@ -55,7 +55,7 @@
           <label for="tab-characters">人物設定</label>
           <label for="tab-geography">地理用語</label>
           <label for="tab-armament">兵器、兵装</label>
-          <label for="tab-record">記録</label>
+          <!-- <label for="tab-record">記録</label>  -->
           <label for="tab-chronicle">歴史</label>
           <label for="tab-words">用語集</label>
         </div>
@@ -90,19 +90,18 @@
                 <div class="int-map-scroll" data-map-scroll>
                   <div class="int-map-canvas" data-map-canvas>
                     <img src="assets/n_map.png" alt="interactive map background">
-                    <!-- icon01丸 nation-map-01 -->
-                    <button class="map-icon map-icon-circle" type="button" data-map-point="point-ciel" data-map-panel="nation" data-map-target="nation-map-01" style="--x: 37%; --y: 38%;" aria-label="NATION icon 01"></button>
-                    <!-- icon02三角 nation-map-02 -->
-                    <button class="map-icon map-icon-triangle" type="button" data-map-point="point-ulheria" data-map-panel="nation" data-map-target="nation-map-02" style="--x: 48%; --y: 34%;" aria-label="NATION icon 02"></button>
-                    <!-- icon03四角 nation-map-03 -->
-                    <button class="map-icon map-icon-square" type="button" data-map-point="point-shemia" data-map-panel="nation" data-map-target="nation-map-03" style="--x: 62%; --y: 58%;" aria-label="NATION icon 03"></button>
-                    <!-- icon04五角形 geo-map-01 -->
-                    <button class="map-icon map-icon-pentagon" type="button" data-map-point="point-city" data-map-panel="geography" data-map-target="geo-map-01" style="--x: 35%; --y: 67%;" aria-label="GEOGRAPHY icon 01"></button>
-                    <!-- icon05六角形 geo-map-02 -->
-                    <button class="map-icon map-icon-hexagon" type="button" data-map-point="point-canopy" data-map-panel="geography" data-map-target="geo-map-02" style="--x: 72%; --y: 46%;" aria-label="GEOGRAPHY icon 02"></button>
-                    <button class="map-icon map-icon-4-1" type="button" data-map-point="point-ns-elensia" data-map-panel="geography" data-map-target="geo-map-03" style="--x: 25%; --y: 12%;" aria-label="GEOGRAPHY icon 03">
-                      <img src="assets/map_icon_4.1.svg">
-                    </button>
+                    <!-- icon01: ダミーラベル01 -->
+                    <button class="map-icon" type="button" data-map-point="point-ciel" data-map-panel="nation" data-map-target="nation-map-01" style="--x: 37%; --y: 38%;" aria-label="ダミーラベル01">ダミー01</button>
+                    <!-- icon02: ダミーラベル02 -->
+                    <button class="map-icon" type="button" data-map-point="point-ulheria" data-map-panel="nation" data-map-target="nation-map-02" style="--x: 48%; --y: 34%;" aria-label="ダミーラベル02">ダミー02</button>
+                    <!-- icon03: ダミーラベル03 -->
+                    <button class="map-icon" type="button" data-map-point="point-shemia" data-map-panel="nation" data-map-target="nation-map-03" style="--x: 62%; --y: 58%;" aria-label="ダミーラベル03">ダミー03</button>
+                    <!-- icon04: ダミーラベル04 -->
+                    <button class="map-icon" type="button" data-map-point="point-city" data-map-panel="geography" data-map-target="geo-map-01" style="--x: 35%; --y: 67%;" aria-label="ダミーラベル04">ダミー04</button>
+                    <!-- icon05: ダミーラベル05 -->
+                    <button class="map-icon" type="button" data-map-point="point-canopy" data-map-panel="geography" data-map-target="geo-map-02" style="--x: 72%; --y: 46%;" aria-label="ダミーラベル05">ダミー05</button>
+                    <!-- icon06: ダミーラベル06 -->
+                    <button class="map-icon" type="button" data-map-point="point-ns-elensia" data-map-panel="geography" data-map-target="geo-map-03" style="--x: 25%; --y: 12%;" aria-label="ダミーラベル06">ダミー06</button>
                   </div>
                 </div>
               </div>
@@ -308,7 +307,6 @@
               </div>
             </details>
             
-          </div>
           </div>
           </div>
         </section>
@@ -578,13 +576,12 @@
                   <div class="int-map-canvas" data-map-canvas>
                     <img src="assets/n_map.png" alt="interactive map background">
                     
-                    <!-- icon 04: 五角形 / GEOGRAPHYの1番目のアコーディオン geo-map-01 にリンク -->
-                    <button class="map-icon map-icon-pentagon" type="button" data-map-point="point-city" data-map-panel="geography" data-map-target="geo-map-01" style="--x: 35%; --y: 67%;" aria-label="GEOGRAPHY icon 01"></button>
-                    <!-- icon 05: 六角形 / GEOGRAPHYの3番目のアコーディオン geo-map-02 にリンク -->
-                    <button class="map-icon map-icon-hexagon" type="button" data-map-point="point-canopy" data-map-panel="geography" data-map-target="geo-map-02" style="--x: 72%; --y: 46%;" aria-label="GEOGRAPHY icon 02"></button>
-                    <button class="map-icon map-icon-4-1" type="button" data-map-point="point-ns-elensia" data-map-panel="geography" data-map-target="geo-map-03" style="--x: 25%; --y: 12%;" aria-label="GEOGRAPHY icon 03">
-                      <img src="assets/map_icon_4.1.svg">
-                    </button>
+                    <!-- icon 04: ダミーラベル04 / GEOGRAPHYの1番目のアコーディオン geo-map-01 にリンク -->
+                    <button class="map-icon" type="button" data-map-point="point-city" data-map-panel="geography" data-map-target="geo-map-01" style="--x: 35%; --y: 67%;" aria-label="ダミーラベル04">ダミー04</button>
+                    <!-- icon 05: ダミーラベル05 / GEOGRAPHYの3番目のアコーディオン geo-map-02 にリンク -->
+                    <button class="map-icon" type="button" data-map-point="point-canopy" data-map-panel="geography" data-map-target="geo-map-02" style="--x: 72%; --y: 46%;" aria-label="ダミーラベル05">ダミー05</button>
+                    <!-- icon 06: ダミーラベル06 / GEOGRAPHYの4番目のアコーディオン geo-map-03 にリンク -->
+                    <button class="map-icon" type="button" data-map-point="point-ns-elensia" data-map-panel="geography" data-map-target="geo-map-03" style="--x: 25%; --y: 12%;" aria-label="ダミーラベル06">ダミー06</button>
                   </div>
                 </div>
               </div>
@@ -665,7 +662,7 @@
               <div class="accordion-body">
               <p>
                 中央海の北東に位置する大山脈。
-                鉱産資源が豊富で、特に鉄鉱石と純粋壊晶が採掘できる。
+                鉱産資源が豊富で、特に鉄鉱石と壊晶が採掘できる。
               </p>
               </div>
             </details>
@@ -691,7 +688,7 @@
               <div class="accordion-body">
               <p>
                 大陸北部に広がる広大な凍土。
-                厳しい寒さにより人もアノマリーも少なく、自然環境との戦いになる。
+                産業壊晶の地表鉱床が多く、採鉱都市を用いた大規模な採掘が行われている。
                 エリシンジムを越えた「極北の地」には巨王&quot;ミストレス&quot;が封印されており、周囲100km単位でアークトゥルス、フレスランド第1機動旅団、第3機械旅団、第2施設旅団が共同で封鎖している。
               </p>
               </div>
@@ -852,6 +849,7 @@
         </section>
 
         <!-- RECORD -->
+         <!--
         <section class="db-panel panel-record">
           <div class="archive-header"><p class="eyebrow">RECOVERED LOG</p><h2>RECORD</h2></div>
           <div class="sub-tabs"><a href="#record-a">VOICE</a><a href="#record-b">BLACK BOX</a><a href="#record-c">REPORT</a></div>
@@ -861,64 +859,16 @@
               <summary>壊れかけの軍用レコーダー</summary>
               <div class="accordion-body">
               <p>---記録開始---<br>
-              私は死にかけている。今まさに、この瞬間に。
+              どうにもならないことだってあるのだ。それが今だっただけだ。
               </p>
-              </div>
-            </details>
-            <details>
-              <summary>これはRECORDの二番目の項目のsummaryです</summary>
-              <div class="accordion-body">
-              <p>これはRECORDの二番目の項目の本文です。報告書や解析結果を記載します。</p>
-              </div>
-            </details>
-            <details>
-              <summary>これはRECORDの三番目の項目のsummaryです</summary>
-              <div class="accordion-body">
-              <p>これはRECORDの三番目の項目の本文です。欠落しているデータや矛盾点を記載します。</p>
-              </div>
-            </details>
-            <details>
-              <summary>これはRECORDの四番目の項目のsummaryです</summary>
-              <div class="accordion-body">
-              <p>これはRECORDの四番目の項目の本文です。関連するミッションや人物を記載します。</p>
-              </div>
-            </details>
-            <details>
-              <summary>これはRECORDの五番目の項目のsummaryです</summary>
-              <div class="accordion-body">
-              <p>これはRECORDの五番目の項目の本文です。プレイヤーが発見する順番などを記載します。</p>
               </div>
             </details>
             </div>
             <div class="accordion-stack" id="record-b" data-stack-title="BLACK BOX">
             <details>
-              <summary>これはb</summary>
+              <summary>壊れた脳味噌</summary>
               <div class="accordion-body">
-              <p>これはRECORDの一番目の項目の本文です。音声ログや回収地点の説明を記載します。</p>
-              </div>
-            </details>
-            <details>
-              <summary>これはRECORDの二番目の項目のsummaryです</summary>
-              <div class="accordion-body">
-              <p>これはRECORDの二番目の項目の本文です。報告書や解析結果を記載します。</p>
-              </div>
-            </details>
-            <details>
-              <summary>これはRECORDの三番目の項目のsummaryです</summary>
-              <div class="accordion-body">
-              <p>これはRECORDの三番目の項目の本文です。欠落しているデータや矛盾点を記載します。</p>
-              </div>
-            </details>
-            <details>
-              <summary>これはRECORDの四番目の項目のsummaryです</summary>
-              <div class="accordion-body">
-              <p>これはRECORDの四番目の項目の本文です。関連するミッションや人物を記載します。</p>
-              </div>
-            </details>
-            <details>
-              <summary>これはRECORDの五番目の項目のsummaryです</summary>
-              <div class="accordion-body">
-              <p>これはRECORDの五番目の項目の本文です。プレイヤーが発見する順番などを記載します。</p>
+              <p>クストースの中枢演算器の内部はヒトの脳に似ている。</p>
               </div>
             </details>
             </div>
@@ -950,27 +900,10 @@
               </p>
               </div>
             </details>
-            <details>
-              <summary>これはRECORDの三番目の項目のsummaryです</summary>
-              <div class="accordion-body">
-              <p>これはRECORDの三番目の項目の本文です。欠落しているデータや矛盾点を記載します。</p>
-              </div>
-            </details>
-            <details>
-              <summary>これはRECORDの四番目の項目のsummaryです</summary>
-              <div class="accordion-body">
-              <p>これはRECORDの四番目の項目の本文です。関連するミッションや人物を記載します。</p>
-              </div>
-            </details>
-            <details>
-              <summary>これはRECORDの五番目の項目のsummaryです</summary>
-              <div class="accordion-body">
-              <p>これはRECORDの五番目の項目の本文です。プレイヤーが発見する順番などを記載します。</p>
-              </div>
-            </details>
           </div>
           </div>
         </section>
+      -->
 
         <!-- ==================================================
           CHRONICLE
@@ -997,16 +930,16 @@
                   <div class="int-map-scroll" data-map-scroll>
                     <div class="int-map-canvas" data-map-canvas>
                       <img src="assets/n_map.png" alt="interactive map background">
-                      <!-- icon 01: 丸 / NATIONの1番目のアコーディオン nation-map-01 にリンク -->
-                      <button class="map-icon map-icon-circle" type="button" data-map-point="point-ciel" data-map-panel="nation" data-map-target="nation-map-01" style="--x: 24%; --y: 42%;" aria-label="NATION icon 01"></button>
-                      <!-- icon 02: 三角 / NATIONの2番目のアコーディオン nation-map-02 にリンク -->
-                      <button class="map-icon map-icon-triangle" type="button" data-map-point="point-ulheria" data-map-panel="nation" data-map-target="nation-map-02" style="--x: 48%; --y: 34%;" aria-label="NATION icon 02"></button>
-                      <!-- icon 03: 四角 / NATIONの3番目のアコーディオン nation-map-03 にリンク -->
-                      <button class="map-icon map-icon-square" type="button" data-map-point="point-shemia" data-map-panel="nation" data-map-target="nation-map-03" style="--x: 62%; --y: 58%;" aria-label="NATION icon 03"></button>
-                      <!-- icon 04: 五角形 / GEOGRAPHYの1番目のアコーディオン geo-map-01 にリンク -->
-                      <button class="map-icon map-icon-pentagon" type="button" data-map-point="point-city" data-map-panel="geography" data-map-target="geo-map-01" style="--x: 35%; --y: 67%;" aria-label="GEOGRAPHY icon 01"></button>
-                      <!-- icon 05: 六角形 / GEOGRAPHYの3番目のアコーディオン geo-map-02 にリンク -->
-                      <button class="map-icon map-icon-hexagon" type="button" data-map-point="point-canopy" data-map-panel="geography" data-map-target="geo-map-02" style="--x: 72%; --y: 46%;" aria-label="GEOGRAPHY icon 02"></button>
+                      <!-- icon 01: ダミーラベル01 -->
+                      <button class="map-icon" type="button" data-map-point="point-ciel" data-map-panel="nation" data-map-target="nation-map-01" style="--x: 24%; --y: 42%;" aria-label="ダミーラベル01">ダミー01</button>
+                      <!-- icon 02: ダミーラベル02 -->
+                      <button class="map-icon" type="button" data-map-point="point-ulheria" data-map-panel="nation" data-map-target="nation-map-02" style="--x: 48%; --y: 34%;" aria-label="ダミーラベル02">ダミー02</button>
+                      <!-- icon 03: ダミーラベル03 -->
+                      <button class="map-icon" type="button" data-map-point="point-shemia" data-map-panel="nation" data-map-target="nation-map-03" style="--x: 62%; --y: 58%;" aria-label="ダミーラベル03">ダミー03</button>
+                      <!-- icon 04: ダミーラベル04 -->
+                      <button class="map-icon" type="button" data-map-point="point-city" data-map-panel="geography" data-map-target="geo-map-01" style="--x: 35%; --y: 67%;" aria-label="ダミーラベル04">ダミー04</button>
+                      <!-- icon 05: ダミーラベル05 -->
+                      <button class="map-icon" type="button" data-map-point="point-canopy" data-map-panel="geography" data-map-target="geo-map-02" style="--x: 72%; --y: 46%;" aria-label="ダミーラベル05">ダミー05</button>
                     </div>
                   </div>
                 </div>
@@ -1107,7 +1040,7 @@
               <div class="accordion-body">
               <p>
               壊晶は臨界濃度に達した時や固形物に付着した場合に<span>侵蝕</span>を引き起こす。これは壊晶がエネルギーを放出しながら周囲の物質を自らに置換する現象であり、構造的に同一の物体に伝播する特性を持つ。<br>
-              活性壊晶が引き起こす侵蝕は爆発的に拡大するため活性侵蝕と呼ばれ、不活性壊晶が周囲の物質に対して起こす侵蝕は恒常侵蝕と呼ばれる。
+              活性壊晶が引き起こす侵蝕は爆発的に�拡大するため活性侵蝕と呼ばれ、不活性壊晶が周囲の物質に対して起こす侵蝕は恒常侵蝕と呼ばれる。
               活性侵蝕は急激に拡大するが発生する壊晶は低純度のものとなるため、産業用途でも利用は困難である。
               恒常侵蝕は拡大速度がとても緩やかであり、1m³拡大するのに数百年の年月を要する代わりに純度の高い壊晶を生み出す。
               大規模な侵蝕が発生した場合、その地域は高濃度の残留結晶によって<span>汚染</span>される。このような壊晶汚染地帯は除染が非常に困難であり、『大氾濫』時に汚染された地域に未だ回復の兆しが見えないこともこれに起因する。<br>
@@ -1219,7 +1152,7 @@
             <details>
               <summary>仮想座標観測錨 / プレーン・アンカー</summary>
               <div class="accordion-body">
-              <p>異層空間において、座標系を3次元空間に同期させる空間安定化装置。一基では効果が薄いが、複数基を陣のように配置して同期稼働させることで安定空間を形成することが可能。座標が流動しているとでも言うべき異層空間では、これがなければ生存すら不可能である。<br>
+              <p>異層空間において、座標系を3次元空間に同期させる空間安定化装置。一基では効果が薄いが、複数基を陣のように配置して同期稼働させることで安定空間を形成することが可能。座標が流動しているとでも呼べる異層空間では、これがなければ生存すら不可能である。<br>
                 原層空間でも異層空間と同様に安定空間の形成が可能であり、主に断層の修復に用いられていた。<br>
                 『大氾濫』によって技術が失われている。
               </p>
@@ -1318,7 +1251,7 @@
               <p>
                 装脚車両などを用いて廃都市などから物資の回収を行う者を指す。<br>
                 しばしば運送屋と混同されるが、こちらはあくまで回収が専門であり長距離の輸送は不得手であることに留意する必要がある。
-                多くの場合は戦闘後の跡地から追い剝ぎのような形で物資を都市に回収する。そのため戦闘を行うことは少ないが、自衛のための武力は備えている。
+                多くの場合は戦闘後の跡地から追い剥ぎのような形で物資を都市に回収する。そのため戦闘を行うことは少ないが、自衛のための武力は備えている。
               </p>
             </div>
             </details>
@@ -1479,7 +1412,7 @@
               </div>
             </details>
             <details>
-              <summary>「鳥」</summary>
+              <summary>鳥</summary>
               <div class="accordion-body">
               <p>
                 鳥は、不吉、異常、波乱の兆しとして認識されている。<br>
@@ -1690,14 +1623,13 @@
   </footer>
 
       <!-- Put your script after the HTML -->
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+<script src="gsap.min.js"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+<script src="ScrollTrigger.min.js"></script>
 <!-- ScrollSmoother requires ScrollTrigger -->
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollSmoother.min.js"></script>
+<script src="ScrollSmoother.min.js"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/CustomEase.min.js"></script>
-
+<script src="CustomEase.min.js"></script>
 <script> 
  document.addEventListener("DOMContentLoaded", (event) => {
   gsap.registerPlugin(ScrollTrigger,ScrollSmoother,CustomEase)
