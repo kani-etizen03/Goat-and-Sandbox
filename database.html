@@ -65,13 +65,13 @@
         =================================================== -->
         <section class="db-panel panel-nation">
           <div class="archive-header">
-            <p class="eyebrow">NATION FILE</p>
-            <h2>NATION</h2>
+            <p class="eyebrow">NATION</p>
+            <h2>国家、勢力</h2>
           </div>
           <div class="sub-tabs">
-            <a href="#nation-a">REPUBLIC</a>
-            <a href="#nation-b">ALLIANCE</a>
-            <a href="#nation-c">INDEPENDENT</a>
+            <a href="#nation-a">組織</a>
+            <a href="#nation-b">旧国家</a>
+            <a href="#nation-c">武装勢力</a>
           </div>
 
           <div class="map-accordion-layout">
@@ -90,30 +90,21 @@
                 <div class="int-map-scroll" data-map-scroll>
                   <div class="int-map-canvas" data-map-canvas>
                     <img src="assets/n_map.png" alt="interactive map background">
-                    <!-- icon01: ダミーラベル01 -->
-                    <button class="map-icon" type="button" data-map-point="point-ciel" data-map-panel="nation" data-map-target="nation-map-01" style="--x: 37%; --y: 38%;" aria-label="ダミーラベル01">ダミー01</button>
-                    <!-- icon02: ダミーラベル02 -->
-                    <button class="map-icon" type="button" data-map-point="point-ulheria" data-map-panel="nation" data-map-target="nation-map-02" style="--x: 48%; --y: 34%;" aria-label="ダミーラベル02">ダミー02</button>
-                    <!-- icon03: ダミーラベル03 -->
-                    <button class="map-icon" type="button" data-map-point="point-shemia" data-map-panel="nation" data-map-target="nation-map-03" style="--x: 62%; --y: 58%;" aria-label="ダミーラベル03">ダミー03</button>
-                    <!-- icon04: ダミーラベル04 -->
-                    <button class="map-icon" type="button" data-map-point="point-city" data-map-panel="geography" data-map-target="geo-map-01" style="--x: 35%; --y: 67%;" aria-label="ダミーラベル04">ダミー04</button>
-                    <!-- icon05: ダミーラベル05 -->
-                    <button class="map-icon" type="button" data-map-point="point-canopy" data-map-panel="geography" data-map-target="geo-map-02" style="--x: 72%; --y: 46%;" aria-label="ダミーラベル05">ダミー05</button>
-                    <!-- icon06: ダミーラベル06 -->
-                    <button class="map-icon" type="button" data-map-point="point-ns-elensia" data-map-panel="geography" data-map-target="geo-map-03" style="--x: 25%; --y: 12%;" aria-label="ダミーラベル06">ダミー06</button>
+                    <button class="map-icon" type="button" data-map-point="point-ciel" data-map-panel="nation" data-map-target="nation-map-01" style="--x: 37%; --y: 38%;" aria-label="サテローダル組合">サテローダル組合</button>
+                    <button class="map-icon" type="button" data-map-point="point-ulheria" data-map-panel="nation" data-map-target="nation-map-02" style="--x: 69.5%; --y: 30%;" aria-label="ノーブルダル組合">ノーブルダル組合</button>
+                    <button class="map-icon" type="button" data-map-point="point-shemia" data-map-panel="nation" data-map-target="nation-map-03" style="--x: 58%; --y: 15%;" aria-label="フレスランド">フレスランド</button>
+                    <button class="map-icon" type="button" data-map-point="point-shemia" data-map-panel="nation" data-map-target="nation-map-03" style="--x: 23.5%; --y: 15.5%;" aria-label="キール共同体">キール共同体</button>
                   </div>
                 </div>
               </div>
             </aside>
           <div class="accordion-container">
           
-          <div class="accordion-stack" id="nation-a" data-stack-title="REPUBLIC">
+          <div class="accordion-stack" id="nation-a" data-stack-title="組織">
             <details id="nation-map-01">
               <summary>サテローダル組合</summary>
               <div class="accordion-body">
               <p>旧シエル連邦東部に存在するリガーレの一つ。フェルザー海峡以西の地域に強い影響力を持ち、特に多くの探査員を派遣して大陸各地のリガーレと連絡網を形成している。<br>
-                復興工事が進んでいるものの、慢性的な食料不足に陥っている。
               </p>
             </details>
             <details>
@@ -143,7 +134,7 @@
                 </p>
               </div>
             </details>
-            <details>
+            <details id="nation-map-04">
               <summary>キール共同体</summary>
               <div class="accordion-body">
                 <p>
@@ -187,7 +178,7 @@
               </div>
             </details>
           </div>
-           <div class="accordion-stack" id="nation-b" data-stack-title="ALLIANCE">
+           <div class="accordion-stack" id="nation-b" data-stack-title="旧国家">
             <details>
               <summary>シエル連邦</summary>
               <div class="accordion-body">
@@ -241,7 +232,8 @@
             <details>
               <summary>カレオン</summary>
               <div class="accordion-body">
-              <p>旧大陸平和機構参加国の一つ。中央海東側の内陸部に位置する資源国家。『大氾濫』により崩壊。<br>
+              <p>旧大陸平和機構加盟国の一つであり、中央海東側の内陸部に位置する宗教国家。『大氾濫』により崩壊。<br>
+                国教である瑞光教会が国政、司法、立法に関する発言権を持つことが最大の特徴である。アノマリーの完全な排除を掲げており、「聖燭」という独自の軍事機構を運用した。
             </p>
               </div>
             </details>
@@ -250,12 +242,12 @@
               <div class="accordion-body">
               <p>かつて現在のカレオンとシェミアの中間の地域に存在し、中央海沿岸部を中心に広く勢力圏を持っていた巨大国家。
                 その遠征軍は現在のシエル北部まで到達した記録が残っており、文字通り大陸の全てにその名が語り継がれている。<br>
-                その最後は結託した諸国軍との<button class="term" type="button" data-note="ウルティモのアークトゥルス、カレオンの聖燭三軍、遠くオグバニアからはレオニドも参戦した大会戦。詳細は記録の「五鐘伐戦」の項を参照。">壮絶な戦闘</button>の末、
+                その最後は結託した諸国軍との<button class="term" type="button" data-note="ウルティモのアークトゥルス、カレオンの聖燭三軍、遠くオグバニアからはレオニドも参戦した大会戦。">壮絶な戦闘</button>の末、
             </p>
               </div>
             </details>
           </div>
-          <div class="accordion-stack" id="nation-c" data-stack-title="FORCES">
+          <div class="accordion-stack" id="nation-c" data-stack-title="武装勢力">
             <details>
               <summary>埿土 / シュリーモル</summary>
               <div class="accordion-body">
@@ -298,10 +290,10 @@
               </div>
             </details>
             <details>
-              <summary>第60特務連隊-第3戦闘中隊</summary>
+              <summary>第60特務連隊</summary>
               <div class="accordion-body">
               <p>
-                通称「貸出中隊」。ウルへリアが大陸平和機構に派遣軍として運用権の一部を委譲した特務戦闘中隊であり、特に開けた野戦と殲滅戦を得意とする。
+                通称「貸出連隊」。ウルへリアが大陸平和機構に派遣軍として運用権の一部を委譲した特務部隊であり、特に開けた地形での野戦と殲滅戦を得意とする。
 	              『大氾濫』の際に壊滅した。
               </p>
               </div>
@@ -317,11 +309,16 @@
         <section class="db-panel panel-characters">
           <div class="archive-header">
             <p class="eyebrow">PERSONNEL FILE</p>
-            <h2>CHARACTERS</h2>
+            <h2>人物設定</h2>
           </div>
           <div class="profile-carousel" aria-label="character profiles">
             <article class="profile-card" id="profile-ruin">
               <a class="profile-arrow prev" href="#profile-crow" aria-label="前の人物">‹</a>
+              <!-- 立ち絵切り替え機能（元に戻す場合は、この静的表示ブロックをコメントアウトし、下の flip-portrait ブロックのコメントを解除してください） -->
+              <div class="flip-portrait is-static" aria-label="Ruin 前面立ち絵">
+                <img class="front" src="assets/ruin_front.jpg" alt="Ruin 前面立ち絵">
+              </div>
+              <!--
               <div class="flip-portrait">
                 <input type="checkbox" id="flip-ruin">
                 <label for="flip-ruin">
@@ -329,6 +326,7 @@
                   <img class="back" src="assets/ruin_back.png" alt="Ruin 背面立ち絵">
                 </label>
               </div>
+              -->
               <div class="profile-copy">
                 <p class="eyebrow">ARTS CASTER / LEADER</p>
                 <h3>ルイン</h3>
@@ -346,44 +344,41 @@
                 ルインは優れたアーツ適性を持つ術師だ。彼女に関する情報はサテローダル組合の人事部に保存され、クラス４の機密指定を受ける。資料請求の際は必ず原印による割印を施した様式-３の書簡を持参すること。<br>
                 =====<br>
               ルインは優れたアーツ適正と強力な固有術式を有しており、野戦において高い適性を持つ。
-              彼女はアーツさえ習熟すれば一般的な探査員よりも圧倒的に強いが、彼女に尊敬や畏怖といった感情を抱く者は少ない。むしろ、親しみを少し超えてハラスメントぎりぎりの行為すら受ける始末である。
+              彼女のもつポテンシャルは一般的な探査員よりも圧倒的に高いが、彼女に尊敬や畏怖といった感情を抱く者は少ない。
               これは彼女の争いを好まない穏やかな性格と、そのやや幼い挙動が周囲の認識を歪めてしまっているためだ。後にアルフィーと「巡礼」に出るまでの2か月間、彼女はずっとマスコット扱いだった。<br>
-              彼女の知識欲は凄まじい。記憶喪失が発覚してから社会規範や地理、歴史などに非常に強い好奇心を示した後、組合内の公開できる限りの資料の全てを僅か1週間で読破してしまったほどである。<br>
-              =====<br>
               余談だが、ルインが手書きのメモを渡してきた時は注意したほうが良い。大抵ろくでもないアーツが仕込まれている。
             </p>
                  </div>
                  </details>
-                                  <details>
+              <details>
                   <summary>基礎資料　-02</summary>
                  <div class="accordion-body">
               <p>
                 ルインの固有術式には謎が多い。もとより固有術式とはヒトの脳が密接に関わるため現代のアーツ理論でも未解明部分が多いのだが、彼女のものは特に不可解だ。<br>
-                まず、彼女はアーツユニットを介さずに固有術式を行使できる。アーツユニット────彼女の場合は二つの角笛がこれにあたる────を使用する場合と比較すると精度の低下が有意に認められるが、手笛、指笛、その他管楽器をアーツユニットとして代用できるのだ。<br>
+                まず、彼女はアーツユニットを介さずに固有術式を行使できる。アーツユニット────彼女の場合は黒い角笛もこれにあたる────を使用する場合と比較すると精度の低下が有意に認められるが、手笛、指笛、その他管楽器をアーツユニットとして代用できるのだ。<br>
                 次にアーツ造物に関してだが、彼女の術式が生み出す造物は…異質だ。本来アーツで召喚する被造物は、単純な命令しか認識できない木偶の坊のようなものだ。その上負荷が凄まじく、何体も召喚すれば脳が煮崩れてしまう。
                 しかし彼女のアーツに関しては一瞬ではあるが3体を同時に召喚し、あまつさえ自律行動をしているように見える。<br>
-                ばかげている。現代の壊晶応用工学の粋を凝らした精密機械よりも角笛ごときが優れているだと？<br>
-                ────しかし…あの光環さえもアーツの一部なのだろうか？
+                ばかげている。現代の壊晶応用工学の粋を凝らした精密機械よりも角笛ごときが優れているだと？
               </p>
                  </div>
                  </details>
-                                  <details>
+              <details>
                   <summary>基礎資料　-03</summary>
                  <div class="accordion-body">
               <p>
-                ルインはサテローダル周辺のアンカーレンジ内で、黒い繭のようなものにくるまれた状態発見された。
+                ルインはサテローダル周辺のアンカーレンジ内で、黒い繭のようなものにくるまれた状態で発見された。<br>
                   発見当初既に自身に関する記憶を失っており、それゆえか知識欲が高い。
                   検査のために拘束されていた一週間で組合内の資料や教本の類を読みつくしてしまい、監視役の戦闘員に機密資料をねだった話は有名である。
               </p>
                  </div>
                  </details>
-                                  <details>
+              <details>
                   <summary>権限記録</summary>
                  <div class="accordion-body">
               <p>生来より固有術式を持った者は、それ以外の者と一線を画す。これは決して越えられない壁だ。
                 どれほど幼少からアーツに親しもうと、優れた頭脳で術式を考案しても、それらは「天賦の才」とやらに易々と追い抜かされる。<br>
                 それらはある意味当然のことだ。山を登る獣が鳥に追いつける道理が無いように、もとより異なるものが敵う道理は無い。<br>
-                どうしても追いつきたいのなら────────自らを変容させる他ない。
+                どうしても追いつきたいのなら、自らを変容させる他ない。
               </p>
                  </div>
                  </details>
@@ -405,6 +400,11 @@
 
             <article class="profile-card" id="profile-alfirk">
               <a class="profile-arrow prev" href="#profile-ruin" aria-label="前の人物">‹</a>
+              <!-- 立ち絵切り替え機能（元に戻す場合は、この静的表示ブロックをコメントアウトし、下の flip-portrait ブロックのコメントを解除してください） -->
+              <div class="flip-portrait is-static" aria-label="Alfirk 前面立ち絵">
+                <img class="front" src="assets/alfirk_front.jpg" alt="Alfirk 前面立ち絵">
+              </div>
+              <!--
               <div class="flip-portrait">
                 <input type="checkbox" id="flip-alfirk">
                 <label for="flip-alfirk">
@@ -412,6 +412,7 @@
                   <img class="back" src="assets/alfirk_back.png" alt="Alfirk 背面立ち絵">
                 </label>
               </div>
+              -->
               <div class="profile-copy">
                 <p class="eyebrow">ASSAILANT / AIDE</p>
                 <h3>アルフィー</h3>
@@ -419,7 +420,7 @@
                   <dt>性別</dt><dd>男</dd>
                   <dt>所属</dt><dd>サテローダル組合</dd>
                 </dl>
-                <p>サテローダル組合所属、遼遠探査員。現実的な視点と豊富な経験、高い戦闘能力を持つ。</p>
+                <p>サテローダル組合所属の遼遠探査員。豊富な経験に裏打ちされた現実的な視座と、高い戦闘能力を持つ。</p>
 
                 <div class="accordion-container">
                 <div class="accordion-stack">
@@ -427,18 +428,21 @@
                   <summary>基礎資料　-01</summary>
                  <div class="accordion-body">
               <p>
-                本名はフィン="ライスター"=アルフィルク。ライスターは組合内のコードネームである。サテローダル組合に所属する遼遠探査員であり、機動防御を前提とした近接戦闘において高い実力を持つ。<br>
+                本名はフィン="ライスター"=アルフィルク。ライスターは組合内の識別名である。サテローダル組合に所属する遼遠探査員であり、機動防御を前提とした近接戦闘において高い実力を持つ。<br>
                 =====<br>
                 見える限りの身体は全て機械的な義肢で構成されており、およそ肉体と呼べる部分は見当たらない。彼はあまり気にしていないようだが、その外見と現実主義的な性格も相まって組合の中では様々な噂話が盛り上がった。
                 その内容は「"遺産"から生まれた守護兵」「実はエイリアンが遣わした先鋒」「シエルの生み出した戦闘機械」など様々だが、彼はそのすべてに肯定も否定も示していない。<br>
             </p>
                  </div>
                  </details>
-                                  <details>
+              <details>
                   <summary>基礎資料　-02</summary>
                  <div class="accordion-body">
               <p>
-                アルフィーは過剰に思える程多種多様な武器を携行している。現に一回の探査ですべての装備を使用することは少ないのだが、彼は万が一に備えて常に予備武装
+                アルフィーは戦闘中に主兵装が破損、あるいは奪取された場合に備えての用意として過剰に思える程の多種多様な予備装備を携行している。<br>
+                通常の探査でこれらの予備装備を使用することは滅多にないのだが、彼は決して手入れを欠かさない。
+                これは彼の根幹に染み付いた強迫観念にも似た習慣の一つであり、一朝一夕にはどうにもならないものだ。<br>
+                このような姿は見栄っ張りの臆病者といった誹謗が起こるに十分だったが、彼は特に意に介していない。
               </p>
                  </div>
                  </details>
@@ -446,28 +450,7 @@
                   <summary>基礎資料　-03</summary>
                  <div class="accordion-body">
               <p>
-                彼はコミュニケーションの方法を偏って覚えただけのお人好しだ。
-              </p>
-                 </div>
-                 </details>
-                                  <details>
-                  <summary>権限記録</summary>
-                 <div class="accordion-body">
-              <p>---記録開始---<br>
-                第二次擬似神経接続手術開始。<br>
-                
-                =====<br>
-                h210からr059まで接続成功。<br>
-
-                ---記録終了---
-              </p>
-                 </div>
-                 </details>
-                                  <details>
-                  <summary>新しい筆跡</summary>
-                 <div class="accordion-body">
-              <p>「アルフィー、その膝のプロテクターって意味あるの？その下義体じゃん」<br>
-                「…習慣だ」
+                組合の職員が一度
               </p>
                  </div>
                  </details>
@@ -476,9 +459,12 @@
 
 
               </div>
+            <!--
               <a class="profile-arrow next" href="#profile-rat" aria-label="次の人物">></a>
+            -->
             </article>
 
+            <!--
             <article class="profile-card" id="profile-rat">
               <a class="profile-arrow prev" href="#profile-alfirk" aria-label="前の人物"><</a>
               <div class="flip-portrait">
@@ -547,16 +533,17 @@
               </div>
               <a class="profile-arrow next" href="#profile-lena" aria-label="次の人物">></a>
             </article>
+          -->
           </div>
         </section>
 
         <!-- GEOGRAPHY -->
         <section class="db-panel panel-geography">
-          <div class="archive-header"><p class="eyebrow">TOPOS</p><h2>GEOGRAPHY</h2></div>
+          <div class="archive-header"><p class="eyebrow">GEOGRAPHY</p><h2>地理用語</h2></div>
           <div class="sub-tabs">
-            <a href="#area-a">STRUCTURE</a>
-            <a href="#area-b">NATIVE</a>
-            <a href="#area-c">HETERO SPACE</a>
+            <a href="#area-a">構造物</a>
+            <a href="#area-b">大地形</a>
+            <a href="#area-c">異層空間</a>
           </div>
           
           <div class="map-accordion-layout">
@@ -577,17 +564,17 @@
                     <img src="assets/n_map.png" alt="interactive map background">
                     
                     <!-- icon 04: ダミーラベル04 / GEOGRAPHYの1番目のアコーディオン geo-map-01 にリンク -->
-                    <button class="map-icon" type="button" data-map-point="point-city" data-map-panel="geography" data-map-target="geo-map-01" style="--x: 35%; --y: 67%;" aria-label="ダミーラベル04">ダミー04</button>
+                    <button class="map-icon" type="button" data-map-point="point-city" data-map-panel="geography" data-map-target="geo-map-01" style="--x: 35%; --y: 67%;" aria-label="ダミーラベル04">境界壁</button>
                     <!-- icon 05: ダミーラベル05 / GEOGRAPHYの3番目のアコーディオン geo-map-02 にリンク -->
-                    <button class="map-icon" type="button" data-map-point="point-canopy" data-map-panel="geography" data-map-target="geo-map-02" style="--x: 72%; --y: 46%;" aria-label="ダミーラベル05">ダミー05</button>
+                    <button class="map-icon" type="button" data-map-point="point-canopy" data-map-panel="geography" data-map-target="geo-map-02" style="--x: 72%; --y: 46%;" aria-label="ダミーラベル05">&quot;一本橋&quot;</button>
                     <!-- icon 06: ダミーラベル06 / GEOGRAPHYの4番目のアコーディオン geo-map-03 にリンク -->
-                    <button class="map-icon" type="button" data-map-point="point-ns-elensia" data-map-panel="geography" data-map-target="geo-map-03" style="--x: 25%; --y: 12%;" aria-label="ダミーラベル06">ダミー06</button>
+                    <button class="map-icon" type="button" data-map-point="point-ns-elensia" data-map-panel="geography" data-map-target="geo-map-03" style="--x: 25%; --y: 12%;" aria-label="ダミーラベル06">北西遺構</button>
                   </div>
                 </div>
               </div>
             </aside>
           <div class="accordion-container">
-          <div class="accordion-stack" id="area-a" data-stack-title="STRUCTURE">
+          <div class="accordion-stack" id="area-a" data-stack-title="構造物">
             <details id="geo-map-03">
               <summary>北西遺構</summary>
               <div class="accordion-body">
@@ -613,7 +600,7 @@
               <p>
                 フェルザー海峡を横断する一本の白い橋。装脚車両の車列が通行できる程度の道幅を持ち、大陸西部と東部を繋ぐ交通の要衝である。<br>
                 フェルザー海峡の両岸を真っ直ぐに繋いでおり、やや非合理的な形状をしている。
-                全大陸戦争末期に建造されたと考えられるが、当時の状況で何故こんなにもきれいな一本橋がかけられたかは疑問である。
+                全大陸戦争末期に建造されたと考えられますが、当時の状況で何故こんなにもきれいな一本橋がかけられたかは疑問である。
               </p>
             </div>
           </details>
@@ -629,7 +616,7 @@
             </div>
             </details>
           </div>
-          <div class="accordion-stack" id="area-b" data-stack-title="NATIVE">
+          <div class="accordion-stack" id="area-b" data-stack-title="大地形">
             <details>
               <summary>中央海</summary>
               <div class="accordion-body">
@@ -643,8 +630,8 @@
               <summary>フェルザー海峡</summary>
               <div class="accordion-body">
               <p>
-                大陸の中央南部に存在する海峡。
-                流れが激しく、船では渡れない。
+                中央海の南に存在する海峡。<br>
+                流れが激しく、船で渡ることは困難。大陸において最も重要な交通の要衝でもあり、古くから支配者たちがこぞって自分の旗を立てたがったとされている。
               </p>
               </div>
             </details>
@@ -652,8 +639,9 @@
               <summary>カルディン山脈</summary>
               <div class="accordion-body">
               <p>
-                旧シエル連邦支配地域の南に位置する大山脈。
-                極めて急峻な山々が連なる、壊晶に侵されない極寒と神秘の地。
+                大陸西部中央に存在する大山脈。<br>
+                オーカーサンドランドとイラーヴを分断するように4000ｍ級の急峻な峰々がそびえ立ち、最高標高は8000ｍを超える。
+                その圧倒的な存在感から童話などの中では神格化されていることが多く、周辺住民はある種信仰に近い感覚を抱いている。
               </p>
               </div>
             </details>
@@ -661,7 +649,8 @@
               <summary>ゼファリア山脈</summary>
               <div class="accordion-body">
               <p>
-                中央海の北東に位置する大山脈。
+                大陸北東部に存在する山脈。<br>
+                2000～3800ｍ級の山が立ち並び、裾野を広げている。カレオンの人々にとっては超えるべき自然の試練であり、ウルティモの人々にとっては自分たちの往く道を阻む壁であったとされている。
                 鉱産資源が豊富で、特に鉄鉱石と壊晶が採掘できる。
               </p>
               </div>
@@ -670,7 +659,9 @@
               <summary>フェローモル山脈</summary>
               <div class="accordion-body">
               <p>
-                大陸東部に位置する山脈。
+                大陸東部中央に存在する山脈であり、2300～4000ｍ級の峰々がそびえる。<br>
+                北部は雪解け水を水源とした豊富な植生が広がり、南部には水はけのよい土地を活かしたオリーブやハーブの果樹園が広がる。
+                またブドウとそれを用いたワインの生産が有名である。
               </p>
               </div>
             </details>
@@ -678,23 +669,23 @@
               <summary>オーカーサンドランド</summary>
               <div class="accordion-body">
               <p>
-                カルディン山脈以南に広がる広大な砂漠。
-                非常に乾燥しており、壊晶を含んだ砂嵐が頻繫に発生する。
-              </p>
+                カルディン山脈以南に広がる広大な砂漠地帯。他の大陸諸地域と比較して非常に晴天率が高く、黄色の岩と砂が地平線まで広がる。
+                多くの人々にとって未開の地、未踏の地として認識されているが、少なくとも『大氾濫』以前はブエル連合に属する国家が各々の文化を築き、岩とアーツが融合した独特の文化が発展していた。
+               </p>
               </div>
             </details>
             <details>
               <summary>エリシンジム</summary>
               <div class="accordion-body">
               <p>
-                大陸北部に広がる広大な凍土。
-                産業壊晶の地表鉱床が多く、採鉱都市を用いた大規模な採掘が行われている。
-                エリシンジムを越えた「極北の地」には巨王&quot;ミストレス&quot;が封印されており、周囲100km単位でアークトゥルス、フレスランド第1機動旅団、第3機械旅団、第2施設旅団が共同で封鎖している。
+                中央海北側に広がる凍土。<br>
+                地表鉱床が至る所に存在するため古くから壊晶の燃料利用が盛んに行なわれてきた。自然環境は極めて過酷であり、年間平均気温は-5℃を記録する。
+                そのため古くから熱能系アーツが日常的に用いられており、現在も描画アーツで暖を取ると言った風習が続いている。
               </p>
               </div>
             </details>
           </div>
-          <div class="accordion-stack" id="area-c" data-stack-title="HETERO SPACE">
+          <div class="accordion-stack" id="area-c" data-stack-title="異層空間">
             <details>
               <summary>過負荷領界</summary>
               <div class="accordion-body">
@@ -707,15 +698,14 @@
             </details>
           </div>
           </div>
-          </div>
         </section>
 
         <!-- ARMAMENT -->
         <section class="db-panel panel-armament">
-          <div class="archive-header"><p class="eyebrow">EQUIPMENT FILE</p><h2>ARMAMENT</h2></div>
-          <div class="sub-tabs"><a href="#weapon-a">HAND WEAPON</a><a href="#weapon-b">ARTS UNIT</a><a href="#weapon-c">DEVICE</a><a href="#weapon-d">ARMED THINGS</a></div>
+          <div class="archive-header"><p class="eyebrow">ARMAMENT</p><h2>兵器、兵装</h2></div>
+          <div class="sub-tabs"><a href="#weapon-a">携行兵装</a><a href="#weapon-b">アーツユニット</a><a href="#weapon-c">旧兵器</a><a href="#weapon-d">装甲兵器</a></div>
           <div class="accordion-container">
-           <div class="accordion-stack" id="weapon-a" data-stack-title="HAND WEAPON">
+           <div class="accordion-stack" id="weapon-a" data-stack-title="携行兵装">
             <details><summary>衝撃装置</summary>
               <div class="accordion-body">
               <p>
@@ -750,7 +740,6 @@
               <p>
                 アルフィーが常に腰に帯びている一振りの直刀。<br>
                 加圧式壊晶兵装であり、対人、対アノマリーに高い効果を発揮する。
-                
               </p>
             </div>
             </details>
@@ -763,7 +752,7 @@
             </details>
            </div>
 
-           <div class="accordion-stack" id="weapon-b" data-stack-title="ARTS UNIT">
+           <div class="accordion-stack" id="weapon-b" data-stack-title="アーツユニット">
             <details><summary>MARO-T</summary>
               <div class="accordion-body">
               <p>
@@ -788,20 +777,15 @@
               </p>
             </div>
             </details>
-            <details><summary>これはHAND WEAPONの四番目の項目のsummaryです</summary>
-              <div class="accordion-body">
-              <p>これはHAND WEAPONの四番目の項目の本文です。関連する人物や事件を記載します。</p>
-            </div>
-            </details>
            </div>
 
-           <div class="accordion-stack" id="weapon-c" data-stack-title="OLD WEAPON">
+           <div class="accordion-stack" id="weapon-c" data-stack-title="旧兵器">
             <details><summary>ハミングシェル</summary>
               <div class="accordion-body">
               <p>
                 旧ハルシュが開発し、大陸平和機構が運用した大量破壊兵器。
                 複数のレッドライトの連鎖崩壊反応から起爆力を抽出し、活性侵蝕を伴う大規模な爆発を起こす。
-                かつて旧シエルに対して1発が使用され、天蓋都市3基を崩壊させた。
+                かつて旧シエルに対して5発が使用され、天蓋都市3区域を崩壊させた。
               </p>
             </div>
             </details>
@@ -813,14 +797,9 @@
               </p>
             </div>
             </details>
-            <details><summary>これはHAND WEAPONの三番目の項目のsummaryです</summary>
-              <div class="accordion-body">
-              <p>これはHAND WEAPONの三番目の項目の本文です。物語上の意味や象徴性を記載します。</p>
-            </div>
-            </details>
            </div>
 
-           <div class="accordion-stack" id="weapon-d" data-stack-title="ARMED THINGS">
+           <div class="accordion-stack" id="weapon-d" data-stack-title="装甲兵器">
             <details><summary>エンデ級工廠艦</summary>
               <div class="accordion-body">
               <p>
@@ -832,15 +811,7 @@
             <details><summary>ベルドランチェ</summary>
               <div class="accordion-body">
               <p>
-                要修正。
-                つよい装脚戦車。
-              </p>
-            </div>
-            </details>
-            <details><summary>これはHAND WEAPONの三番目の項目のsummaryです</summary>
-              <div class="accordion-body">
-              <p>
-
+                荒野で用いられる大型の装脚戦車。堅牢な装甲と多数の砲塔を搭載しており、その火力は小型の陸上艦に匹敵する。
               </p>
             </div>
             </details>
@@ -910,7 +881,7 @@
           地図と年表。注釈は class="term" と data-note を付けるとクリックで表示されます。
         =================================================== -->
         <section class="db-panel panel-chronicle">
-          <div class="archive-header"><p class="eyebrow">HISTORY / GEOGRAPHY</p><h2>CHRONICLE</h2></div>
+          <div class="archive-header"><p class="eyebrow">CHRONICLE</p><h2>略歴</h2></div>
           <div class="chronicle-layout">
             <div class="chronicle-map-slot">
               <button class="int-map-mobile-toggle" type="button" data-int-map-open>MAP</button>
@@ -930,26 +901,24 @@
                   <div class="int-map-scroll" data-map-scroll>
                     <div class="int-map-canvas" data-map-canvas>
                       <img src="assets/n_map.png" alt="interactive map background">
-                      <!-- icon 01: ダミーラベル01 -->
+                      <!--
+                       icon 01: ダミーラベル01 
                       <button class="map-icon" type="button" data-map-point="point-ciel" data-map-panel="nation" data-map-target="nation-map-01" style="--x: 24%; --y: 42%;" aria-label="ダミーラベル01">ダミー01</button>
-                      <!-- icon 02: ダミーラベル02 -->
+                       icon 02: ダミーラベル02 
                       <button class="map-icon" type="button" data-map-point="point-ulheria" data-map-panel="nation" data-map-target="nation-map-02" style="--x: 48%; --y: 34%;" aria-label="ダミーラベル02">ダミー02</button>
-                      <!-- icon 03: ダミーラベル03 -->
+                       icon 03: ダミーラベル03 
                       <button class="map-icon" type="button" data-map-point="point-shemia" data-map-panel="nation" data-map-target="nation-map-03" style="--x: 62%; --y: 58%;" aria-label="ダミーラベル03">ダミー03</button>
-                      <!-- icon 04: ダミーラベル04 -->
+                       icon 04: ダミーラベル04 
                       <button class="map-icon" type="button" data-map-point="point-city" data-map-panel="geography" data-map-target="geo-map-01" style="--x: 35%; --y: 67%;" aria-label="ダミーラベル04">ダミー04</button>
-                      <!-- icon 05: ダミーラベル05 -->
+                       icon 05: ダミーラベル05 
                       <button class="map-icon" type="button" data-map-point="point-canopy" data-map-panel="geography" data-map-target="geo-map-02" style="--x: 72%; --y: 46%;" aria-label="ダミーラベル05">ダミー05</button>
+                    -->
                     </div>
                   </div>
                 </div>
               </aside>
             </div>
             <div class="timeline">
-              <article>
-                <time>～4061</time>
-                <p>現存記録不足。詳細不明。要修正。</p>
-              </article>
               <article>
                 <time>5934</time>
                 <p>シエル連邦成立。天蓋都市構想開始。</p>
@@ -1013,7 +982,7 @@
 
               <article>
                 <time>6629</time>
-                <p>ルインが目覚める。</p>
+                <p>サテローダル近郊で一人の少女が発見される。</p>
               </article>
             </div>
           </div>
@@ -1021,10 +990,10 @@
 
         <!-- WORDS -->
         <section class="db-panel panel-words">
-          <div class="archive-header"><p class="eyebrow">GLOSSARY</p><h2>WORDS</h2></div>
-          <div class="sub-tabs"><a href="#words-a">TECH</a><a href="#words-b">WORLD VIEW</a><a href="#words-c">SLANG</a><a href="#words-d">ANOMALY</a></div>
+          <div class="archive-header"><p class="eyebrow">WORDS</p><h2>用語集</h2></div>
+          <div class="sub-tabs"><a href="#words-a">技術用語</a><a href="#words-b">一般用語</a><a href="#words-c">俗語</a><a href="#words-d">アノマリー</a></div>
           <div class="accordion-container">
-          <div class="accordion-stack" id="words-a" data-stack-title="TECH">
+          <div class="accordion-stack" id="words-a" data-stack-title="技術用語">
             <details>
               <summary>壊晶 / フラグライト</summary>
               <div class="accordion-body">
@@ -1055,7 +1024,7 @@
               <p>
                 壊晶の持つ形態の一つ。壊晶が大気中に細かい流体として存在している状態を指す。<br>
                 基本的には人が吸い込んでもそこに含まれる壊晶は極々微量であるため問題ないが、体内に蓄積された壊晶は自然に排出されないため、継続的に融晶濃度が高い空間で生活していると褶曲障害を引き起こす可能性がある。<br>
-                融晶は高度1800～3000mに集まり分厚い雲を形成する性質がある。この雲の層を<span>白融雲層</span>といい、内部は高い融晶濃度によって常に活性侵蝕が発生している。
+                融晶は高度1800～6000mに集まり分厚い雲を形成する性質がある。この雲の層を<span>白融雲層</span>といい、内部は高い融晶濃度によって常に活性侵蝕が発生している。
               </p>
               </div>
             </details>
@@ -1113,21 +1082,6 @@
                   <br>
                   固有術式は一部のヒトやアノマリーが持っているオリジナルの術式である。それぞれ独特な効果を持ち、負荷も小さい傾向にある。
                   非常に多様な効果を発揮する一方、そのメカニズムは完全にブラックボックスであり解析や再現に成功した例は存在しない。
-                </p>
-              </div>
-            </details>
-            <details>
-              <summary>アーツ=派生</summary>
-              <div class="accordion-body">
-                <p>
-                  アーツにも系統が存在し、現代まで続くアーツ系の多くは古式描画系から派生したものである。<br>
-                  平面上に描いた特定の図画を術式として扱う<span>描画系アーツ</span>は現存する最古のアーツであり、初心者も気軽に行使することができる。
-                  ただし図画の精度がそのまま術式の質として表れるため誤術のリスクや出力のブレがひどく、また負荷は小さいが複雑な術式を扱おうとすると非現実的なサイズの図画を要する。
-                  総じて非効率的で、現在は一部地域で儀礼的に用いられるのみである。<br>
-                  アーツユニットで複合術式を構築する方式は<span>機械系アーツ</span>と呼ばれ、大陸各国に広く普及している。
-                  主な特徴として術式を回路として扱うために安定性が高く、技術の共有や同一の術式の安定した行使が可能である。代わりに負荷は比較的高い。<br>
-                  ブエルの<span>砂術</span>は古式描画系の色が強く残った非機械的アーツであり、流体の制御と「あいまいな術式」を得意とする。
-                  個人の感性が強く影響するため各々が自分のスタイルを確立しており、体系的な理論が存在しない事も大きな特徴である。
                 </p>
               </div>
             </details>
@@ -1209,12 +1163,12 @@
               </div>
             </details>
           </div>
-          <div class="accordion-stack" id="words-b" data-stack-title="WORLD VIEW">
+          <div class="accordion-stack" id="words-b" data-stack-title="一般用語">
             <details><summary>リガーレ</summary>
               <div class="accordion-body">
               <p>
-                『大氾濫』後に誕生した、国家に替わりうる組織。
-                文明の復興と失った土地の奪還を掲げて都市の再建や物流の復活などに各々力を入れている。
+                『大氾濫』後に誕生した、国家に替わる統治組織である。 文明の復興と失った土地の奪還を掲げて都市の再建や物流の復活などに各々力を入れている。<br>
+                その多くは「組合」と呼称され、都市の再建、発電、食糧プラントといった基礎インフラから勢力圏内の治安維持、周囲の壊晶汚染地帯の探査や装備品の研究開発まで様々な分野で活動している。
               </p>
             </div>
             </details>
@@ -1277,7 +1231,7 @@
               <div class="accordion-body">
               <p>
                 リガーレ内の役職の一つであり、都市内部の治安維持を担う。<br>
-                規約違反を感知した
+                基本的にツーマンセルで行動し、組合規約に違反した者の捕縛や都市内での様々なトラブルシューティングなどを行う。近年は都市内部での治安維持活動やマッドヘッドの捜索に動員されることが多い。
               </p>
             </div>
             </details>
@@ -1303,12 +1257,13 @@
             <details><summary>ブリガンド</summary>
               <div class="accordion-body">
               <p>
-                文明に属さない野党。
+                荒野で生活し、盗賊行為や略奪を行う者たちを指す。<br>
+                その発端は都市が発展し始めた3700年代に、問題を起こして荒野に追放された浮浪者たちにあった。食料プラントもその日の家も持たない彼等は生きるために他人から奪うしかなかったが、3世代目以降になると生活の向上を目指して積極的に他人から略奪をするようになった。<br>
+                まともな教育も受けておらず、道具の使い方も知らない彼等を人間と見なせない人もおり、一時は学術連で知能指数が一定値以下の者は人間と呼べないのでは、という意見まで起こったが、現在それらは棄却されている。
               </p>
             </div>
             </details>
-            <details>
-              <summary>陸上艦</summary>
+            <details><summary>陸上艦</summary>
               <div class="accordion-body">
               <p>
                 危険な荒野を越えてヒトとモノが行き来する為に、人々が作り出した移動手段の形。<br>
@@ -1319,8 +1274,7 @@
               </p>
               </div>
             </details>
-            <details>
-              <summary>装脚車両</summary>
+            <details><summary>装脚車両</summary>
               <div class="accordion-body">
               <p>
                 陸上艦より少し以前に誕生した歩行する車両。
@@ -1329,8 +1283,7 @@
               </p>
               </div>
             </details>
-            <details>
-              <summary>廃棄戦車 / シュロス</summary>
+            <details><summary>廃棄戦車 / シュロス</summary>
               <div class="accordion-body">
               <p>
                 旧シエル連邦支配地域で見られる自立稼働する装脚戦車。<br>
@@ -1339,8 +1292,7 @@
               </p>
               </div>
             </details>
-            <details>
-              <summary>火砲</summary>
+            <details><summary>火砲</summary>
               <div class="accordion-body">
               <p>
                 アーツが発見されてから、火砲に関する技術は発展を停止した。<br>
@@ -1351,8 +1303,7 @@
               </p>
               </div>
             </details>
-            <details>
-              <summary>戦争</summary>
+            <details><summary>戦争</summary>
               <div class="accordion-body">
               <p>
                 戦争にも歴史が存在する。
@@ -1364,8 +1315,7 @@
               </p>
               </div>
             </details>
-            <details>
-              <summary>オーロラ</summary>
+            <details><summary>オーロラ</summary>
               <div class="accordion-body">
               <p>
                 極光とも呼ばれるこの光は、ホーキング値の高い場所に発生する現象の一つである。<br>
@@ -1377,16 +1327,15 @@
             </details>
 
           </div>
-          <div class="accordion-stack" id="words-c" data-stack-title="SLANG">
+          <div class="accordion-stack" id="words-c" data-stack-title="俗語">
             <details>
               <summary>『大氾濫』</summary>
               <div class="accordion-body">
               <p>
-                改暦6593年春に起きた大陸規模の大災害を指す。<br>
-                その内訳は主に3種に大別され、「濁潮」と呼ばれる黒い活性侵蝕と、それに付随して顕現した「黒い山羊」のアノマリー、そして各地敵性アノマリーの急激な活性化が同時多発的に発生した。
-                これによって多くの都市がその機能を失い、人々は既存の技術体系も社会基盤も、知識さえ喪ってしまった。
-                また人口も『大氾濫』の前後で約1割弱まで落ち込み、各種の産業もそのノウハウの多くが受け継がれることなく消えてしまった。管理の届かない市街区は武装集団の隠れ家にもなっている。
-                特に壊晶の先端応用技術は再現が難しく、仮想座標観測錨やARDなど多くの技術がロストテクノロジー化している。
+                6593年12月18日に発生した未曾有の大災害。<br>
+                「濁潮」と呼ばれる未知の侵蝕とそれに付随して顕現した「山獣」や「角獣」などと呼称される生物アノマリー、そして各アノマリーのフラッドが同時多発的に発生した。
+                これによって多くの都市はその機能を喪失し、人々は既存の技術体系や社会基盤、多くの知識を失ってしまった。特に壊晶の先端応用技術は再現が難しく、仮想座標観測錨や空力制流器、擬似アーツなどの多くの技術がロストテクノロジーと化している。<br>
+                また、約40億4000万人だった大陸人口は9割以上が死亡、あるいは行方不明になり、後の統計から算出すると3億2000万人程度まで減少した。
               </p>
               </div>
             </details>
@@ -1407,18 +1356,7 @@
                 特に記載のない限り中央海を意味するが、稀に大陸外洋を指すこともある。<br>
                 海には極めて高濃度の融晶が溶け込んでおり、生命体は確認されていない。現段階では小さなアノマリーがしばしば水面から顔を覗かせるのみである。
                 洋上の船舶は余程特殊な処理を行わない限り白融雲層を超える融晶濃度に耐え切れないため、海上交通手段は非常に稀である。<br>
-                因みに、大陸の海岸線はこの海洋侵蝕によって年1mm程のペースで後退している。直ちに大陸が消失するような事態にはならないが、対策を講じなければいずれ取り返しがつかなくなってしまう。
-              </p>
-              </div>
-            </details>
-            <details>
-              <summary>鳥</summary>
-              <div class="accordion-body">
-              <p>
-                鳥は、不吉、異常、波乱の兆しとして認識されている。<br>
-                往々にしてホーキング値の高い場所、或いはこれから高くなる場所に出現するこの飛行生命体は、肉体的な強度こそ低いものの歪曲した空間の影響を受けずに生存が可能である。
-                情報元が確認できない資料の中では断層から現れたと記載されている事があり、その生態は謎に包まれている。<br>
-                発見した場合は警戒を怠らず、計器類に注意しながらその場を離れること。
+                因みに、大陸の海岸線はこの海洋侵蝕によって年1mm程のペースで後退している。直ちに大陸が消失するような事態にはならないが、対策を講じなければいずれ取り返しがつかなくなってしまうだろう。
               </p>
               </div>
             </details>
@@ -1479,7 +1417,7 @@
             </details>
             
           </div>
-          <div class="accordion-stack" id="words-d" data-stack-title="ANOMALY">
+          <div class="accordion-stack" id="words-d" data-stack-title="アノマリー">
             <details><summary>アノマリー</summary>
               <div class="accordion-body">
               <p>
@@ -1512,13 +1450,7 @@
               </p>
               </div>
             </details>
-            <details><summary>レッドライト</summary>
-              <div class="accordion-body">
-              <p>
-                ありふれたアノマリー。赤い光
-              </div>
-            </details>
-            <details><summary>スワンプマン</summary>
+            <details><summary>マッドヘッド</summary>
               <div class="accordion-body">
               <p>
                 大陸各地で見られるアノマリー。捕食した対象の体構造を模倣する性質を持ち、人に擬態することが可能。
