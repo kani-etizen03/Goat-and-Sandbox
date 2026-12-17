@@ -89,7 +89,7 @@ updateHeader();
 
 /* ==================================================
   INT-MAP / 地図のズーム・遷移・モバイル表示制御
-  ここは後から編集しやすいように、各機能ごとに小さな塊として整理しています。
+  モジュール化する
 ================================================== */
 document.addEventListener("DOMContentLoaded", () => {
   const intMapLayouts = document.querySelectorAll(".map-accordion-layout");
@@ -106,7 +106,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const mapIcons = layout.querySelectorAll(".map-icon");
     const mapHintButtons = layout.querySelectorAll(".map-term");
 
-    // どの要素が無くてもページ全体には影響しないようにする。
+    // どの要素が無くてもページ全体には影響しないように
     if (!shell || !toggleButton || !canvas || !scrollArea) return;
 
     let zoomLevel = 1;
@@ -175,8 +175,8 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     // ツールバーのボタン操作
-    zoomInButton?.addEventListener("click", () => setZoom(zoomLevel + 0.3));
-    zoomOutButton?.addEventListener("click", () => setZoom(zoomLevel - 0.3));
+    zoomInButton?.addEventListener("click", () => setZoom(zoomLevel + 0.5));
+    zoomOutButton?.addEventListener("click", () => setZoom(zoomLevel - 0.5));
     zoomResetButton?.addEventListener("click", () => {
       zoomLevel = 1;
       panX = 0;
@@ -744,4 +744,32 @@ function openAccordion(detail, body) {
       });
     });
   }
+});
+
+/* ==================================================
+  モバイル閲覧推奨通知
+================================================== */
+document.addEventListener("DOMContentLoaded", () => {
+  if (window.innerWidth > 1000) return;
+  if (document.querySelector(".mobile-view-notice")) return;
+
+  const notice = document.createElement("div");
+  notice.className = "mobile-view-notice";
+  notice.setAttribute("role", "status");
+  notice.setAttribute("aria-live", "polite");
+  notice.textContent = "モバイル端末での閲覧は非推奨です。PCでの閲覧を推奨します";
+  document.body.appendChild(notice);
+
+  requestAnimationFrame(() => {
+    notice.classList.add("is-visible");
+  });
+
+  window.setTimeout(() => {
+    notice.classList.remove("is-visible");
+    notice.classList.add("is-hiding");
+
+    window.setTimeout(() => {
+      notice.remove();
+    }, 450);
+  }, 3000);
 });

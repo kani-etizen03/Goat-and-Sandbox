@@ -24,6 +24,18 @@
 }
 
 @font-face {
+  font-family: "font-palam";
+  src: local("ZenKakuGothicNew-Medium"),
+       url("ZenKakuGothicNew-Medium.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "font-p-l";
+  src: local("ZenKakuGothicNew-Regular"),
+       url("ZenKakuGothicNew-Regular.ttf") format("truetype");
+}
+
+@font-face {
   font-family: "font-label";
   src: local("x14y24pxHeadUpDaisy"),
        url("font/x14y24pxHeadUpDaisy.ttf") format("truetype");
@@ -444,7 +456,7 @@ _________________ここはトップページのロード用 */
 .eyebrow {
   margin: 0 0 14px;
   color: var(--accent);
-  font-family: "font-jp";
+  font-family: "font-palam";
   font-size: 0.82rem;
   letter-spacing: 0.16em;
 }
@@ -465,14 +477,14 @@ _________________ここはトップページのロード用 */
 }
 
 .hero-lead {
-  font-family: "font-jp";
+  font-family: "font-p-l";
   width: min(560px, 100%);
   margin: 28px 0 0;
 }
 
 .hero-lead p {
   margin-top: 2%;
-  font-family: "font-jp";
+  font-family: "font-palam";
   font-size:large;
   color: #101010
 }
@@ -489,7 +501,7 @@ _________________ここはトップページのロード用 */
   min-width: 164px;
   padding: 13px 20px;
   border: 1px solid var(--line);
-  font-family: "font-jp";
+  font-family: "font-palam";
   letter-spacing: 0.12em;
   text-align: center;
   transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
@@ -1089,7 +1101,7 @@ top-pageのビジュアルラベル。左上と左下に表示する。*/
   display: block;
   margin: 30px 0 12px;
   color: var(--accent);
-  font-family: "font-jp";
+  font-family: "font-palam";
   font-size: 0.9rem;
   letter-spacing: 0.08em;
   text-align: left;
@@ -1106,7 +1118,7 @@ top-pageのビジュアルラベル。左上と左下に表示する。*/
   background: rgba(255, 255, 255, 0.02);
   color: var(--text);
   padding: 12px 14px;
-  font-family: "font-jp";
+  font-family: "font-palam";
   font-size: 0.9rem;
   letter-spacing: 0.04em;
   outline: none;
@@ -1215,7 +1227,6 @@ top-pageのビジュアルラベル。左上と左下に表示する。*/
   aspect-ratio: 1885 / 1320;
   border: 1px solid var(--line);
   background: rgba(7, 11, 14, 0.72);
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.28);
   overflow: hidden;
 }
 
@@ -1232,7 +1243,7 @@ top-pageのビジュアルラベル。左上と左下に表示する。*/
 .int-map-close,
 .int-map-mobile-toggle {
   border: 1px solid var(--line);
-  background: rgba(150,150,150, 0.86);
+  background: var(--bg);
   color: var(--text);
   cursor: pointer;
 }
@@ -1774,7 +1785,7 @@ height: max(40vw,1000px);
   padding: 28px clamp(20px, 6vw, 88px);
   border-top: 1px solid var(--line);
   color: var(--muted);
-  font-family: "font-jp";
+  font-family: "font-p-l";
   letter-spacing: 0.08em;
 }
 
@@ -1909,6 +1920,11 @@ height: max(40vw,1000px);
     padding-top: 104px;
   }
 
+  .hero-copy {
+    top: 104px;
+    bottom: auto;
+  }
+
   .hero-status {
     position: static;
     margin-top: 38px;
@@ -1941,6 +1957,10 @@ height: max(40vw,1000px);
 
   .flip-portrait label {
     min-height: 390px;
+  }
+
+  .flip-portrait {
+    max-height: 560px;
   }
 
   .site-footer {
@@ -1993,6 +2013,20 @@ height: max(40vw,1000px);
     min-height: 320px;
   }
 
+  .top-logo {
+  max-width: 40dvh;
+  }
+
+  .hero-visual {
+    opacity: 0;
+    /*
+    width: 100vw;
+    height: auto;
+    position: absolute;
+    top: 0px;
+    left: 0px;*/
+  }
+
   .visual-label {
     left: 16px;
     right: 16px;
@@ -2015,6 +2049,40 @@ height: max(40vw,1000px);
   .news-item-title {
     font-size: 1rem;
   }
+}
+
+/* ==================================================
+  モバイル閲覧推奨通知バナー
+================================================== */
+.mobile-view-notice {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10000;
+  width: 100%;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--text);
+  font-family: "font-palam";
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transform: translateY(-105%);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mobile-view-notice.is-visible {
+  transform: translateY(0);
+}
+
+.mobile-view-notice.is-hiding {
+  transform: translateY(-105%);
 }
 
 /*スプラッシュ用参考サイト
