@@ -106,7 +106,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const mapIcons = layout.querySelectorAll(".map-icon");
     const mapHintButtons = layout.querySelectorAll(".map-term");
 
-    // どの要素が無くてもページ全体には影響しないようにする。
+    // どの要素が無くてもページ全体には影響しないように
     if (!shell || !toggleButton || !canvas || !scrollArea) return;
 
     let zoomLevel = 1;
@@ -175,8 +175,8 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     // ツールバーのボタン操作
-    zoomInButton?.addEventListener("click", () => setZoom(zoomLevel + 0.3));
-    zoomOutButton?.addEventListener("click", () => setZoom(zoomLevel - 0.3));
+    zoomInButton?.addEventListener("click", () => setZoom(zoomLevel + 0.5));
+    zoomOutButton?.addEventListener("click", () => setZoom(zoomLevel - 0.5));
     zoomResetButton?.addEventListener("click", () => {
       zoomLevel = 1;
       panX = 0;
