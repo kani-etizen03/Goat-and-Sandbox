@@ -26,13 +26,13 @@
 @font-face {
   font-family: "font-palam";
   src: local("ZenKakuGothicNew-Medium"),
-       url("ZenKakuGothicNew-Medium.ttf") format("truetype");
+       url("font/ZenKakuGothicNew-Medium.ttf") format("truetype");
 }
 
 @font-face {
   font-family: "font-p-l";
   src: local("ZenKakuGothicNew-Regular"),
-       url("ZenKakuGothicNew-Regular.ttf") format("truetype");
+       url("font/ZenKakuGothicNew-Regular.ttf") format("truetype");
 }
 
 @font-face {
